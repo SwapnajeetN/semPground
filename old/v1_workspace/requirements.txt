@@ -1,0 +1,13 @@
+streamlit
+pandas
+numpy
+scikit-learn
+sentence-transformers
+openpyxl
+xlrd
+tiktoken
+pypdf
+python-docx
+faiss-cpu          # optional (fast ANN)
+# textract           # optional (.doc legacy)
+

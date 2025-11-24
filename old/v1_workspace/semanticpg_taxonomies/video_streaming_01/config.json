@@ -1,0 +1,10 @@
+{
+  "embedding_model": "sentence-transformers/all-MiniLM-L6-v2",
+  "created_at": 1763931566.0196571,
+  "columns": [
+    "Level 1",
+    "Level 2",
+    "Level 3"
+  ],
+  "desc_col": "Niche semantic description"
+}
